@@ -24,4 +24,4 @@ Write a Python program that:
   -    Natural logarithm (log base e) of the number
   -    Sine of the number (in radians)
 3. Displays the calculated results.
-3. Displays the final sum.
+4. Displays the final sum.
